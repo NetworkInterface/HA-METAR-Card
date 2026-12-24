@@ -8,6 +8,8 @@ A clean, native-styled Home Assistant Lovelace card for **any sensor that provid
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=NetworkInterface&repository=HA-METAR-Card&category=plugin)
 
+![HA METAR Card screenshot](https://github.com/user-attachments/assets/5c52539a-6c09-4275-8fdc-9410aa646fb6)
+
 ## Features
 
 - **FAA Flight Category Pill**: Automatically computed from ceiling and visibility (`VFR` green, `MVFR` blue, `IFR` red, `LIFR` magenta).
