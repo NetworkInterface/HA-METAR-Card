@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.0.1
+
+- Fixed card overlap in Home Assistant Sections views (mobile and full-width) by setting `getGridOptions().rows` to `"auto"` instead of a hardcoded `4` rows.
+
 ## v1.0.0
 
 - Initial release of `ha-metar-card` supporting any raw METAR sensor (REST, MQTT, template, or `ha_metar_weather`).

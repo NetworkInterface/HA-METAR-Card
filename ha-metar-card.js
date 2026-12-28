@@ -1,4 +1,4 @@
-const CARD_VERSION = "1.0.0";
+const CARD_VERSION = "1.0.1";
 
 const DEFAULT_CONFIG = {
   station: "KSFO",
@@ -951,7 +951,7 @@ class MetarMatrixCard extends HTMLElement {
   }
 
   getGridOptions() {
-    return { columns: 12, rows: 4, min_columns: 6, min_rows: 2 };
+    return { columns: 12, rows: "auto", min_columns: 6, min_rows: 2 };
   }
 }
 
