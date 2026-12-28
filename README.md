@@ -8,6 +8,9 @@ A clean, native-styled Home Assistant Lovelace card for **any sensor that provid
 
 [![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=NetworkInterface&repository=HA-METAR-Card&category=plugin)
 
+> [!IMPORTANT]
+> **Not for aviation navigation or flight planning.** Displayed METAR data, flight categories, and Density Altitude calculations are for informational purposes only. Always consult official aviation weather sources and certified flight planning tools before flying.
+
 ![HA METAR Card screenshot](https://github.com/user-attachments/assets/5c52539a-6c09-4275-8fdc-9410aa646fb6)
 
 ## Features
